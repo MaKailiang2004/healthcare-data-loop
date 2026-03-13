@@ -1,0 +1,19 @@
+# 医疗健康数据闭环 - 依赖
+# ETL 与 Mock 数据
+pandas>=2.0.0
+pyarrow>=14.0.0
+pydantic>=2.0.0
+
+# 主题建模与 Agent 洞察
+scikit-learn>=1.3.0
+jieba>=0.42.1
+openai>=1.0.0
+
+# BI 看板（决策支持闭环 UI）
+streamlit>=1.28.0
+plotly>=5.18.0
+
+# 后续模块占位（按需取消注释）
+# pyspark>=3.4.0
+# langchain>=0.1.0
+# bertopic>=0.16.0

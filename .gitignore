@@ -1,0 +1,43 @@
+# 环境与密钥（切勿提交）
+.env
+.env.local
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# 数据与产出（体量大时可选择不提交）
+data/raw/*.parquet
+data/raw/*.csv
+data/cleaned/*.parquet
+data/cleaned/*.csv
+data/processed/*.parquet
+data/processed/*.csv
+
+# 日志与缓存
+logs/*.log
+logs/*.txt
+!logs/.gitkeep
+*.cache
+
+# IDE 与系统
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# 测试与覆盖率
+.pytest_cache/
+.coverage
+htmlcov/
